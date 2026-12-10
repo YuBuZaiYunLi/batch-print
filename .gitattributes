@@ -1,0 +1,4 @@
+# AutoCAD 脚本以 GBK 保存，禁止 Git 转换换行符与编码
+*.lsp -text
+*.ctb -text
+*.pc3 -text
