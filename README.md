@@ -47,6 +47,12 @@ AutoCAD 自带的 `PLOT` 一次只有**一个打印任务、一个打印区域�
 
 ---
 
+## 下载
+
+不装 Git 也能用：到 [Releases](https://github.com/YuBuZaiYunLi/batch-print/releases/latest) 下载 `多份打印工具.lsp`，按下文「安装」加载即可。
+
+---
+
 ## 安装
 
 ### 临时使用
